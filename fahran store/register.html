@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Register - Fahran Store</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="brand">Fahran Store</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Create Account</h1>
+  <form id="registerForm" class="auth">
+    <input id="rusername" placeholder="Username" required minlength="3" />
+    <input id="remail" placeholder="Email" type="email" required />
+    <input id="rpassword" placeholder="Password (min 6 chars)" type="password" required minlength="6" />
+    <button type="submit" class="btn">Register</button>
+  </form>
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</main>
+
+<footer>
+  <p>&copy; Fahran Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

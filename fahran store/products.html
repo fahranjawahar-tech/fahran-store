@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Fahran Store - Products</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="brand">Fahran Store</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Products</h1>
+  <div id="productList" class="grid"></div>
+
+  <h2>Your Wishlist</h2>
+  <div id="wishlist" class="grid small"></div>
+
+  <h2>Your Orders</h2>
+  <div id="orders" class="grid small"></div>
+
+  <h2>Reviews</h2>
+  <div id="reviews" class="reviews"></div>
+
+  <h2>Report an Issue</h2>
+  <form id="reportForm" class="report">
+    <input placeholder="Your name" id="reportName" required />
+    <input placeholder="Email" id="reportEmail" type="email" required />
+    <textarea placeholder="Describe the issue" id="reportText" required></textarea>
+    <button type="submit" class="btn">Send Report</button>
+  </form>
+</main>
+
+<footer>
+  <p>&copy; Fahran Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
